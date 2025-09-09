@@ -1,0 +1,33 @@
+<div class="loginBox">
+  <img class="user" src="https://i.ibb.co/yVGxFPR/2.png" height="100px" width="100px" />
+  <h3>Sign in here</h3>
+  <form action="login.php" method="post">
+    <div class="inputBox">
+      <input id="uname" type="text" [(ngModel)]="username" name="Username" placeholder="Username" />
+      <input
+        id="pass"
+        type="password"
+        name="Password"
+        [(ngModel)]="password"
+        placeholder="Password"
+      />
+    </div>
+    <input type="submit" (click)="login()" name="" value="Login" />
+  </form>
+  <a href="#">Forget Password<br /> </a>
+  <div class="text-center">
+    <p style="color: #59238f">Sign-Up</p>
+    <label for="usuarios">Seleccione usuario </label>
+    <select
+      class="form-control"
+      value="seleccione"
+      name="usuarios"
+      [(ngModel)]="seleccion"
+      (change)="onChange(seleccion)"
+    >
+      <option value="admin">admin</option>
+      <option value="usuario">usuario</option>
+      <option value="fulanito">Fulanito</option>
+    </select>
+  </div>
+</div>
